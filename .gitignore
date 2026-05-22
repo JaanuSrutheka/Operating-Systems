@@ -1,0 +1,12 @@
+# Compiled binaries
+a.out
+monitor
+passive_monitor
+
+# Object files and temporary build outputs
+*.o
+*.out
+
+# OS specific files
+.DS_Store
+Thumbs.db
